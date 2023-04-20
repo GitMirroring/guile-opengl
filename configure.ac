@@ -1,6 +1,6 @@
 dnl -*- Autoconf -*-
 
-AC_INIT(guile-opengl, 0.1.0)
+AC_INIT(guile-opengl, 0.2.0)
 AC_COPYRIGHT([
 
 Guile-OpenGL
