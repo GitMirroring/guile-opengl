@@ -60,6 +60,8 @@ update-enums: gl/parse.go
 update-manual:
 	cd $(top_srcdir)/doc; ../build-aux/gendocs.sh --email bug-guile@gnu.org guile-opengl "GNU Guile-OpenGL manual"
 
+dvi: # Don't build dvi docs
+
 EXTRA_DIST += env.in COPYING COPYING.LESSER examples upstream-doc
 EXTRA_DIST += LICENSE README AUTHORS NEWS
 
