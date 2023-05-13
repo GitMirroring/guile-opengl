@@ -7,6 +7,7 @@ Please send Guile-OpenGL bug reports to bug-guile@gnu.org.
 
 Guile-OpenGL 0.2.0:
 
+* Updated packed-struct implementation.
 * Build system now supports Guile 3.0.
 * Build system now installs compiled modules in proper location.
 
